@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TLE-ICT Portfolio | Enzo Madulid Nuñez</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TLE-ICT Portfolio</h1>
+    <p class="subtitle">By Enzo Madulid Nuñez</p>
+    <a href="Eportfolio.html" class="back-btn">← Back to Home</a>
+  </header>
+
+  <main>
+    <!-- Outputs per Lesson -->
+    <section class="content-section">
+      <h2>I. Outputs per Lesson</h2>
+      <div class="lesson-container">
+        <div class="lesson-card">
+    
+<div class="lesson-card">
+  <h3>Lesson 1: What is CSS?</h3>
+
+  <p><strong>Definition:</strong> CSS stands for <em>Cascading Style Sheets</em>. It describes how HTML elements are displayed on screen, paper, or in other media. CSS helps separate content from design, making websites easier to maintain and more visually appealing.</p>
+
+  <h4>Why Use CSS?</h4>
+  <ul>
+    <li>Defines styles for webpages including design, layout, and display variations.</li>
+    <li>Provides consistency across multiple pages.</li>
+    <li>Saves time — one CSS file can control many pages.</li>
+    <li>Improves accessibility and responsiveness.</li>
+    <li>Enhances visual design with layout, colors, and animations.</li>
+  </ul>
+
+  <h4>Content Layer</h4>
+  <p>The content layer defines and arranges text, images, animations, sounds, and videos using HTML tags. It acts as the structure or foundation of a website — similar to how a house’s frame supports the entire building.</p>
+  <p><strong>Good Content Layer practices include:</strong></p>
+  <ul>
+    <li>Text that’s clear and understandable without visuals.</li>
+    <li>Alternative text for images, videos, or sounds.</li>
+    <li>Properly structured text (headings, paragraphs, and lists).</li>
+    <li>Explanations for acronyms and abbreviations.</li>
+    <li>Content accessible to colorblind users and clear in all formats.</li>
+    <li>Notifying users when content changes their environment (e.g. “Opens in a new window”).</li>
+  </ul>
+
+  <h4>Presentation Layer</h4>
+  <p>The presentation layer controls how the content is seen by the viewer in a web browser.</p>
+  <p><strong>Key guidelines:</strong></p>
+  <ul>
+    <li>Ensure text can be zoomed without breaking the layout.</li>
+    <li>Interactive elements must be easy to find and use.</li>
+    <li>Maintain good contrast between text, images, and backgrounds.</li>
+  </ul>
+
+  <h4>Benefits of Using CSS</h4>
+  <ul>
+    <li>Reduces repetitive code — style once, reuse everywhere.</li>
+    <li>Allows easy maintenance and updates across pages.</li>
+    <li>Makes pages more visually appealing and professional.</li>
+    <li>Improves overall site performance and organization.</li>
+  </ul>
+
+  <h4>Capabilities of CSS</h4>
+  <ul>
+    <li>Makes web pages easily updatable by applying a single style to multiple elements.</li>
+    <li>Lets designers position and layer objects precisely on a page.</li>
+    <li>Allows the creation of custom tags for special formatting or effects.</li>
+  </ul>
+
+  <h4>Advantages of CSS</h4>
+  <ul>
+    <li>Speeds up development by reusing code.</li>
+    <li>Decreases file sizes and increases loading speed.</li>
+    <li>Allows flexibility and creative design control.</li>
+    <li>Makes maintenance and updates easier.</li>
+    <li>Separates structure (HTML) from style (CSS) for better organization.</li>
+  </ul>
+
+  <a href="outputs/lesson1.html" class="lesson-link">View Browser Output</a>
+</div>
+
+<div class="lesson-card">
+  <h3>Lesson 2: Structure of CSS</h3>
+
+  <h4>Structure of CSS</h4>
+  <p><strong>Selector</strong> – The HTML element you want to style. It is a pattern used to select elements on a webpage to which a set of CSS rules will be applied.</p>
+  <p><strong>Property</strong> – The style attribute you want to modify. Properties define how an HTML element should be displayed or rendered by the browser.</p>
+  <p><strong>Value</strong> – The setting assigned to a CSS property. A property and its value form a declaration, which defines how an element is styled.</p>
+  <p><strong>Declaration</strong> – A single instruction that defines a specific style for an element.</p>
+  <p><strong>Declaration Block</strong> – A block that contains one or more declarations defining the styling rules for selected elements.</p>
+
+  <h4>The Style Sheet and Its Parts</h4>
+  <ul>
+    <li>A set of instructions to a web browser on how to display various elements on a web page.</li>
+    <li>Each CSS file or embedded style is a series of statements identifying elements and how to display them.</li>
+  </ul>
+
+  <h4>How Do Style Sheets Work?</h4>
+  <p>Style sheets are text files that separate content from appearance. HTML holds the content, while CSS defines how it looks. Browsers read both to display the web page properly.</p>
+  <ol>
+    <li>The <code>type</code> attribute should always be <code>&lt;style type="text/css"&gt;</code>.</li>
+    <li>CSS code can be enclosed in HTML comments (<code>&lt;!-- ... --&gt;</code>) for backward compatibility, though all modern browsers now support CSS.</li>
+  </ol>
+
+  <h4>Three Kinds of CSS</h4>
+
+  <h5>1. External Style Sheets</h5>
+  <ul>
+    <li>Can be applied to multiple pages for consistency.</li>
+    <li>Allow you to change the entire site’s design by editing one .css file.</li>
+    <li>Have a <code>.css</code> file extension.</li>
+  </ul>
+
+  <h5>2. Embedded (Internal) Style Sheets</h5>
+  <ul>
+    <li>Placed within the <code>&lt;head&gt;</code> section of an HTML document.</li>
+    <li>Used for document-wide styling.</li>
+    <li>Overrides external styles when both are applied.</li>
+  </ul>
+
+  <h5>3. Inline Styles</h5>
+  <p>Inline styles are added directly to an element using the <code>style</code> attribute. Example:</p>
+  <pre><code>&lt;p style="font-family:Arial; color:red; text-align:justify"&gt;This is styled text.&lt;/p&gt;</code></pre>
+
+  <h4>Linked Style Sheets</h4>
+  <ul>
+    <li>External files linked via the <code>&lt;link&gt;</code> tag in the <code>&lt;head&gt;</code>.</li>
+    <li>Contain only style rules, not HTML.</li>
+    <li>Can be written in any text editor and saved with a <code>.css</code> extension.</li>
+    <li>Let you change an entire website by editing one file.</li>
+  </ul>
+
+  <h4>CSS Comments</h4>
+  <p>Comments are used to explain code and improve readability. They are ignored by browsers.</p>
+  <pre><code>/* This is a CSS comment */</code></pre>
+
+  <a href="outputs/lesson2.html" class="lesson-link">View Browser Output</a>
+</div>
+
+<div class="lesson-card">
+  <h3>Lesson 3: Inline, Internal, and External CSS</h3>
+
+  <h4>Inline Style Sheets</h4>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;CSS Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1 style="color:blue; text-align:center;"&gt;Hello, Inline CSS!&lt;/h1&gt;
+  &lt;p style="font-size:18px; color:green;"&gt;This paragraph uses inline CSS.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+  <h4>External Style Sheets</h4>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;CSS Example&lt;/title&gt;
+  &lt;link rel="stylesheet" href="style.css" type="text/css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello, External CSS!&lt;/h1&gt;
+  &lt;p&gt;This paragraph uses external CSS.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+
+/* style.css */
+h1 { color: orange; text-align: center; }
+p  { font-size: 18px; color: brown; }
+</code></pre>
+
+  <h4>Embedded (Internal) Style Sheets</h4>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;CSS Example&lt;/title&gt;
+  &lt;style&gt;
+    h1 { color:red; text-align:center; }
+    p  { font-size:18px; color:purple; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello, Internal CSS!&lt;/h1&gt;
+  &lt;p&gt;This paragraph uses internal CSS.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+  <h4>Display Property</h4>
+  <p>The <strong>display</strong> property controls how elements are shown on a page.  
+  Elements can be <em>block-level</em> (stack vertically) or <em>inline-level</em> (flow horizontally).</p>
+
+  <h5>Block-level elements</h5>
+  <ul>
+    <li><code>&lt;p&gt;</code></li>
+    <li><code>&lt;ol&gt;</code>, <code>&lt;ul&gt;</code>, <code>&lt;dl&gt;</code></li>
+    <li>All headings</li>
+    <li><code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;div&gt;</code></li>
+  </ul>
+
+  <h5>Inline-level elements</h5>
+  <ul>
+    <li><code>&lt;a&gt;</code></li>
+    <li><code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;b&gt;</code>, <code>&lt;i&gt;</code>, <code>&lt;span&gt;</code></li>
+  </ul>
+
+  <p><strong>Important:</strong> Inline elements cannot contain block elements.</p>
+
+  <h5>Display Property Keywords</h5>
+  <table>
+    <tr><th>Property</th><th>Keyword</th><th>Description</th></tr>
+    <tr><td>display:</td><td>inline</td><td>Horizontal (inline) layout</td></tr>
+    <tr><td>display:</td><td>block</td><td>Vertical (block) layout</td></tr>
+    <tr><td>display:</td><td>list-item</td><td>Displays as a list item</td></tr>
+    <tr><td>display:</td><td>none</td><td>Element hidden; no layout space</td></tr>
+    <tr><td>display:</td><td>inherit</td><td>Inherits display from parent</td></tr>
+  </table>
+
+  <h4>&lt;div&gt; Tag</h4>
+  <ul>
+    <li>Divides the contents of a web page into sections.</li>
+    <li>Used to apply styles to different parts of a page.</li>
+    <li>Is a <strong>block-level</strong> element, often used for layout.</li>
+    <li>Provides spacing before and after the section by default.</li>
+  </ul>
+
+  <h4>&lt;span&gt; Tag</h4>
+  <ul>
+    <li>Applies to <strong>inline</strong> content within text.</li>
+    <li>Used to emphasize or style specific words or sentences.</li>
+  </ul>
+
+  <h4>Span and Div Tags</h4>
+  <ul>
+    <li>Do not have default styling; used with CSS for formatting.</li>
+    <li><code>&lt;div&gt;&lt;/div&gt;</code> creates line breaks before and after;  
+        <code>&lt;span&gt;&lt;/span&gt;</code> does not.</li>
+    <li><code>&lt;span&gt;</code> is for small inline sections;  
+        <code>&lt;div&gt;</code> is for larger block sections.</li>
+  </ul>
+
+  <h5>Attributes for &lt;span&gt; and &lt;div&gt;</h5>
+  <table>
+    <tr><th>Attribute</th><th>Definition</th><th>Example</th></tr>
+    <tr>
+      <td>class</td>
+      <td>Indicates which CSS style to apply</td>
+      <td><code>&lt;div class="style1"&gt;&lt;/div&gt;</code></td>
+    </tr>
+  </table>
+
+  <a href="outputs/lesson3.html" class="lesson-link">View Browser Output</a>
+</div>
+
+<div class="lesson-card">
+  <h3>Lesson 4: CSS Rules, Classes, and Selectors</h3>
+
+  <h4>CSS Rule</h4>
+  <p>A <strong>CSS rule</strong> has two main parts: a <em>selector</em> and one or more <em>style declarations</em>.</p>
+  <p>The basic format of a CSS style rule is as follows:</p>
+
+  <pre><code>&lt;tag style="property:value;"&gt;Inline Style Example&lt;/tag&gt;
+
+selector {
+  property1: value;
+  property2: value;
+  property3: value;
+}
+</code></pre>
+
+  <h4>Classes</h4>
+  <p>A <strong>class</strong> is a user-defined selector used to apply a specific style to selected HTML elements. It can be reused across multiple elements for consistent styling.</p>
+
+  <ul>
+    <li>Classes are defined using a dot (<code>.</code>).</li>
+    <li>Used with the <code>class="classname"</code> attribute in HTML.</li>
+    <li>Can be written in two ways:
+      <ul>
+        <li><code>p.golden { color: blue; }</code> — applies only to paragraphs with class “golden”.</li>
+        <li><code>.sodapop { color: red; }</code> — applies to any element with class “sodapop”.</li>
+      </ul>
+    </li>
+    <li>One element can have multiple classes, and one class can apply to many elements.</li>
+  </ul>
+
+  <h4>Example</h4>
+  <pre><code>p.golden { color: blue; }
+.sodapop { color: red; }
+
+&lt;p class="golden"&gt;This is a blue paragraph.&lt;/p&gt;
+&lt;p class="sodapop"&gt;This is a red paragraph.&lt;/p&gt;
+</code></pre>
+
+  <h4>Class Selector vs. Element + Class Selector</h4>
+  <p>There are two types of class selectors:</p>
+
+  <ul>
+    <li><strong>.classname</strong> — applies to any element with that class.</li>
+    <li><strong>element.classname</strong> — applies only to that specific element type with that class.</li>
+  </ul>
+
+  <pre><code>/* Example */
+p.note {
+  color: blue;
+  font-size: 18px;
+}
+</code></pre>
+
+  <p><strong>Why use them?</strong></p>
+  <ul>
+    <li><code>.classname</code> → reusable across different elements.</li>
+    <li><code>element.classname</code> → precise control over one specific type of element.</li>
+  </ul>
+
+  <h4>HTML and CSS Example</h4>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Selectors&lt;/title&gt;
+  &lt;link rel="stylesheet" href="selector2.css" type="text/css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1 align="center"&gt;Harry Potter Series&lt;/h1&gt;
+  &lt;p class="harry2"&gt;HP1: Philosopher's Stone&lt;/p&gt;
+  &lt;p class="harry"&gt;HP2: Chamber of Secrets&lt;/p&gt;
+  &lt;p class="harry2"&gt;HP3: Prisoner of Azkaban&lt;/p&gt;
+  &lt;p class="harry"&gt;HP4: Goblet of Fire&lt;/p&gt;
+  &lt;p&gt;HP5: Half-Blood Prince&lt;/p&gt;
+  &lt;p class="harry"&gt;HP6: Deathly Hallows&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+  <pre><code>/* selector2.css */
+p.harry {
+  color: red;
+  font-style: italic;
+  background-color: yellow;
+}
+
+p.harry2 {
+  font-weight: bold;
+  color: green;
+  background-color: gray;
+}
+</code></pre>
+
+  <h4>Grouping Selectors</h4>
+  <p>You can group multiple selectors in a single CSS rule by separating them with commas.</p>
+  <pre><code>/* Separate rules */
+h1 { color: blue; }
+p { color: blue; background-color: black; }
+
+/* Grouped rule */
+h1, p { color: blue; background-color: black; }
+</code></pre>
+
+  <a href="outputs/lesson4.html" class="lesson-link">View Browser Output</a>
+</div>
+
+<div class="lesson-card">
+  <h3>Lesson 5: ID Selector and When to Use Different CSS Selectors</h3>
+
+  <h4>ID Selector</h4>
+  <p>The <strong>ID selector</strong> is used to style a single, unique element on a webpage. It is defined using a <code>#</code> symbol followed by the identifier name, and it uses the <code>id</code> attribute in HTML.</p>
+
+  <ul>
+    <li>Applies a style to one unique element on a page.</li>
+    <li>Usually used for page titles, headers, or navigation bars.</li>
+    <li>Defined using a <strong>#</strong> before the selector name.</li>
+    <li>IDs should not start with numbers because some browsers don’t support that format.</li>
+    <li>Each ID must be unique — you cannot have two elements with the same ID.</li>
+  </ul>
+
+  <h4>Example</h4>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;ID Selector Example&lt;/title&gt;
+  &lt;style&gt;
+    #mainTitle {
+      color: darkblue;
+      text-align: center;
+      background-color: lightgray;
+      padding: 10px;
+      border-radius: 5px;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1 id="mainTitle"&gt;Welcome to My Webpage&lt;/h1&gt;
+  &lt;p&gt;This is an example of an ID selector applied to the heading.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+  <h4>When to Use Different CSS Selectors</h4>
+
+  <h5>1. Class Selector (<code>.classname</code>)</h5>
+  <p>Use when styling <strong>multiple elements</strong> that share the same appearance or function. Great for reusable styles across different tags.</p>
+
+  <pre><code>.highlight {
+  color: red;
+  font-weight: bold;
+}
+&lt;p class="highlight"&gt;This text is highlighted.&lt;/p&gt;
+&lt;h2 class="highlight"&gt;This heading is also highlighted.&lt;/h2&gt;
+</code></pre>
+
+  <h5>2. ID Selector (<code>#idname</code>)</h5>
+  <p>Use when styling <strong>a single unique element</strong> (e.g., headers, navigation bars, or specific sections).</p>
+
+  <pre><code>#footer {
+  text-align: center;
+  color: gray;
+}
+&lt;div id="footer"&gt;All Rights Reserved&lt;/div&gt;
+</code></pre>
+
+  <h5>3. Element or Tag Selector</h5>
+  <p>Use when you want to style <strong>all instances of an HTML tag</strong> across the page (e.g., every &lt;p&gt; or &lt;h1&gt; tag).</p>
+
+  <pre><code>p {
+  font-size: 18px;
+  color: black;
+}
+</code></pre>
+
+  <h5>4. Universal Selector (<code>*</code>)</h5>
+  <p>Applies to <strong>all elements</strong> on a page. Commonly used to reset or normalize browser defaults like margins and padding.</p>
+
+  <pre><code>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+</code></pre>
+
+  <h5>5. Group Selector</h5>
+  <p>Use when <strong>different elements share the same styling</strong>. This reduces repetition and keeps your CSS cleaner.</p>
+
+  <pre><code>h1, h2, p {
+  color: darkblue;
+  font-family: Arial, sans-serif;
+}
+</code></pre>
+
+  <h5>6. Attribute Selector</h5>
+  <p>Use when you want to style elements based on specific <strong>HTML attributes</strong> or their values.</p>
+
+  <pre><code>input[type="text"] {
+  border: 1px solid gray;
+  padding: 5px;
+}
+
+a[target="_blank"] {
+  color: orange;
+}
+</code></pre>
+
+  <a href="outputs/lesson5.html" class="lesson-link">View Browser Output</a>
+</div>
+
+<div class="lesson-card">
+  <h3>Lesson 6: CSS Dimensions, Visibility, and Pseudo-Classes</h3>
+
+  <h4>Properties for Dimensions</h4>
+  <p>The <strong>CSS dimension properties</strong> allow you to define the size and visibility of elements on a webpage. They help control how much space elements take up and whether they are visible or hidden.</p>
+
+  <table class="styled-table">
+    <thead>
+      <tr>
+        <th>Property</th>
+        <th>Definition</th>
+        <th>Example</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>visibility: visible</code></td>
+        <td>Default value — the element is visible.</td>
+        <td><code>p { visibility: visible; }</code></td>
+      </tr>
+      <tr>
+        <td><code>visibility: hidden</code></td>
+        <td>The element is hidden but still takes up space on the page.</td>
+        <td><code>p { visibility: hidden; }</code></td>
+      </tr>
+      <tr>
+        <td><code>visibility: collapse</code></td>
+        <td>Used for table rows or columns to collapse them completely.</td>
+        <td><code>tr { visibility: collapse; }</code></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h4>Example of Dimensions</h4>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Dimensions&lt;/title&gt;
+  &lt;link rel="stylesheet" href="sample.css" type="text/css"&gt;
+&lt;/head&gt;
+&lt;body style="background-image:url('images/hkdl-theme-park-1280x720-new.jpg');"&gt;
+  &lt;h1 align="center"&gt;Twinkle, Twinkle Little Star&lt;/h1&gt;
+  &lt;p class="NoDimensions"&gt;Twinkle, twinkle little star, how I wonder what you are.&lt;/p&gt;
+  &lt;p class="Hidden"&gt;Up above the world so high, like a diamond in the sky.&lt;/p&gt;
+  &lt;p class="HasDimensions"&gt;Twinkle, twinkle little star, how I wonder what you are.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+  <p><strong>Explanation:</strong> The example above shows three paragraphs with different visibility and size settings using CSS classes.</p>
+
+  <h4>Pseudo-Classes and Links</h4>
+  <p><strong>Pseudo-classes</strong> are keywords added to selectors that define a special state of an element. They start with a colon (<code>:</code>) and are not user-defined. One of the most common uses is with <code>&lt;a&gt;</code> tags for links.</p>
+
+  <ul>
+    <li><strong>:link</strong> — applies to unvisited hyperlinks.</li>
+    <li><strong>:visited</strong> — applies to links that have been visited.</li>
+    <li><strong>:hover</strong> — applies when a user hovers over a link or element.</li>
+    <li><strong>:active</strong> — applies when a link is being clicked.</li>
+  </ul>
+
+  <p>These are often remembered in the order: <strong>LVHA</strong> — Link, Visited, Hover, Active.</p>
+
+  <h4>Example of Pseudo-Classes</h4>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;CSS Pseudo-Classes&lt;/title&gt;
+  &lt;link rel="stylesheet" href="gold.css" type="text/css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a href="linkA.html"&gt;Link A&lt;/a&gt;&lt;br&gt;
+  &lt;a href="linkB.html"&gt;Link B&lt;/a&gt;&lt;br&gt;
+  &lt;a href="linkC.html"&gt;Link C&lt;/a&gt;&lt;br&gt;
+  &lt;a href="linkD.html"&gt;Link D&lt;/a&gt;&lt;br&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+  <h4>CSS Code</h4>
+  <pre><code>a {
+  font-family: Arial;
+  font-size: 15px;
+  font-weight: bold;
+  color: red;
+  line-height: 22px;
+}
+
+a:link {
+  color: red;
+}
+a:visited {
+  color: black;
+}
+a:hover {
+  color: green;
+}
+a:active {
+  color: blue;
+}
+</code></pre>
+
+  <p>Pseudo-classes make web pages interactive by changing the appearance of elements when users hover, click, or visit them.</p>
+
+  <a href="outputs/lesson6.html" class="lesson-link">View Browser Output</a>
+</div>
+
+
+
+
+      </div>
+    </section>
+
+    <!-- School Activities -->
+    <section class="content-section">
+      <h2>II. Second Quarter School Activities</h2>
+
+<!-- Cluster Meet -->
+<div class="event-section">
+  <h3>Cluster Meet</h3>
+  <div class="media-gallery">
+    <img src="images/ClusterMeet1.jpg" alt="ClusterMeet1">
+    <img src="images/ClusterMeet2.jpg" alt="ClusterMeet2">
+    <video controls><source src="videos/ClusterMeet.mp4" type="video/mp4"></video>
+  </div>
+  <div class="reflection">
+    <h4>Reflection</h4>
+    <p>The Cluster Meet taught me the value of perseverance, teamwork, and representing our school with pride. Competing with other schools showed me how effort and preparation pay off, and how challenges can make us stronger. I can apply what I learned by maintaining discipline and determination in every goal I set, whether in academics or personal growth. I actively participated in the event as part of our school’s team, which gave me a sense of pride and motivation to do my best. If I were to share this experience with a classmate, I would explain that cluster meets are about more than just winning — they’re about growth, unity, and learning from others. It’s important to have such events because they build school spirit, foster friendships, and help us showcase our talents and hard work.</p>
+  </div>
+</div>
+
+
+      <!-- Buwan ng Wika -->
+      <div class="event-section">
+        <h3>Buwan ng Wika</h3>
+        <div class="media-gallery">
+          <img src="images/BuwanNgWika1.jpg" alt="BuwanNgWika1">
+          <img src="images/BuwanNgWika2.jpg" alt="BuwanNgWika2">
+          <video controls><source src="videos/BuwanNgWika.mp4" type="video/mp4"></video>
+        </div>
+        <div class="reflection">
+          <h4>Reflection</h4>
+          <p>Buwan ng Wika reminded me of the beauty and importance of our national language and culture. I learned that Filipino is more than just a subject — it is a symbol of our identity and unity as a nation. I can apply this learning by using and promoting our language proudly in everyday communication. I participated in the decorations and classroom presentations, where I helped express our pride in being Filipino. If I were to teach this to a classmate, I would explain that honoring our language helps preserve our culture and history. Events like Buwan ng Wika are essential because they strengthen our national pride, encourage creativity, and remind us to love and appreciate our heritage.</p>
+        </div>
+      </div>
+
+      <!-- Intramurals -->
+      <div class="event-section">
+        <h3>Intramurals</h3>
+        <div class="media-gallery">
+          <img src="images/Intrams1.jpg" alt="Intrams1">
+          <img src="images/Intrams2.jpg" alt="Intrams2">
+          <video controls><source src="videos/Intrams.mp4" type="video/mp4"></video>
+        </div>
+        <div class="reflection">
+          <h4>Reflection</h4>
+          <p>During the Intramurals, the most important thing I learned was the true meaning of teamwork and sportsmanship. Playing basketball taught me how vital cooperation and respect are, both in winning and losing. I realized that success doesn’t come from individual skill alone but from supporting and trusting your teammates. I can apply this lesson in real life by being more cooperative and disciplined, especially when working with others in school or at home. I actively participated as a basketball player, which challenged me to improve my focus, determination, and patience. If I were to teach this experience to a classmate, I would explain that sports are not just about competition but also about learning values that shape our character. Having events like Intramurals is important because they bring students together, promote fitness, and remind us of the importance of unity and fair play.</p>
+        </div>
+      </div>
+
+      <!-- Science Month -->
+      <div class="event-section">
+        <h3>Science Month</h3>
+        <div class="media-gallery">
+          <img src="images/ScienceMonth1.jpg" alt="ScienceMonth1">
+          <img src="images/ScienceMonth2.jpg" alt="ScienceMonth2">
+          <video controls><source src="videos/ScienceMonth.mp4" type="video/mp4"></video>
+        </div>
+        <div class="reflection">
+          <h4>Reflection</h4>
+          <p>Science Month taught me how science is deeply connected to our everyday lives. I learned that being curious and observant helps us understand the world better and find solutions to real problems. I can apply what I learned by practicing environmental awareness, using resources wisely, and supporting innovations that improve people’s lives. I participated in activities and projects that showcased scientific ideas, which helped strengthen my appreciation for the subject. If I were to teach this to a classmate, I would explain that science is not just about formulas and experiments — it’s about discovery, curiosity, and understanding how things work. Events like Science Month are important because they inspire students to think critically and creatively, and to see how science can help build a better future.</p>
+        </div>
+      </div>
+
+      <!-- AP Month -->
+      <div class="event-section">
+        <h3>AP Month</h3>
+        <div class="media-gallery">
+          <img src="images/APMonth1.jpg" alt="APMonth1">
+          <img src="images/APMonth2.jpg" alt="APMonth2">
+          <video controls><source src="videos/APMonth.mp4" type="video/mp4"></video>
+        </div>
+        <div class="reflection">
+          <h4>Reflection</h4>
+          <p>During Araling Panlipunan (AP) Month, I learned the importance of understanding our history, government, and economy. It taught me to be a responsible citizen who values participation and awareness of social issues. I can apply what I learned by being more observant and involved in community matters, using knowledge from AP to make informed decisions. I participated in activities that showcased Filipino culture and history, which deepened my understanding of our country’s identity. If I were to teach this topic, I would tell my classmates that AP helps us know who we are and how we can contribute to society. Having AP Month is important because it reminds students of their role in nation-building and develops appreciation for our roots and responsibilities.</p>
+        </div>
+      </div>
+
+      <!-- Teacher’s Day -->
+      <div class="event-section">
+        <h3>Teacher’s Day</h3>
+        <div class="media-gallery">
+          <img src="images/TeachersDay1.jpg" alt="TeachersDay1">
+          <img src="images/TeachersDay2.jpg" alt="TeachersDay2">
+          <video controls><source src="videos/TeachersDay.mp4" type="video/mp4"></video>
+        </div>
+        <div class="reflection">
+          <h4>Reflection</h4>
+          <p>Teacher’s Day taught me to appreciate and value the hard work, dedication, and patience of our teachers. The most important thing I learned is that teaching is not just about giving lessons, but about shaping students’ lives and inspiring them to become better people. I can apply what I learned by showing more respect, gratitude, and kindness to my teachers every day — even through simple actions like listening attentively and saying thank you. I actively participated in Teacher’s Day by helping with class presentations and preparing small surprises to show our appreciation. If I were to explain this to a classmate, I would say that Teacher’s Day is our way of giving back to those who guide us and help us grow. It’s important to have events like this because they remind us to value the people who make a difference in our education and encourage us to express gratitude and respect.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<section class="credits-section fade-in">
+  <h2>Credits</h2>
+  <p><strong>Credits to.</strong> Paham, Lpress, and Reese Kua, Mark Calamba (9 - Faith), Xyrus Canares (9 - Family) For The pictures and videos! </p>
+</section>
+
+  <footer>
+    <p>© 2025 Enzo Madulid Nuñez | TLE-ICT Portfolio</p>
+  </footer>
+</body>
+</html>

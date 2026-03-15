@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AP Portfolio – 4th Quarter</title>
+    <link rel="stylesheet" href="newstyle.css">
+</head>
+<body>
+
+<header>
+    E - Portfolio
+</header>
+
+<nav>
+    <div>Enzo Nunez | Grade 9 Faith</div>
+    <div>
+        <a href="Eportfolio.html">Home</a>
+        <a href="ap4.html">AP Portfolio</a>
+        <a href="tle4.html">ICT / TLE Portfolio</a>
+    </div>
+</nav>
+<section>
+<h2>Lesson 1</h2>
+<button class="collapsible">Show More</button>
+
+<div class="content card lesson-container">
+<div class="lesson-text">
+
+<h3>Pag-unlad at Kaunlaran ng Bansa</h3>
+
+<p>
+Ang pambansang kaunlaran ay tumutukoy sa kalagayan ng isang bansa kung saan ang mga mamamayan ay nakararanas ng pagbuti ng pamumuhay at pag-angat ng ekonomiya. 
+Ito ay hindi lamang pagtaas ng kita ng bansa kundi pati ang pagbuti ng kalidad ng buhay, oportunidad sa trabaho, edukasyon, at serbisyong panlipunan.
+</p>
+
+<h4>Yugto ng Pamumuhay ng Tao</h4>
+<ul>
+<li>Pangangaso at pangingisda</li>
+<li>Pagpapastol</li>
+<li>Pagtatanim</li>
+<li>Handicraft</li>
+<li>Panahong Industriyal</li>
+</ul>
+
+<h4>Pag-unlad</h4>
+<ul>
+<li>Progresibong pagbabago mula mababa patungo sa mas mataas na antas.</li>
+<li>Isang aktibong proseso ng pag-angat ng pamumuhay.</li>
+<li>Tumutukoy sa paglago ng ekonomiya at lipunan.</li>
+</ul>
+
+<h4>Salik ng Pambansang Kaunlaran</h4>
+<ul>
+<li>Likas na yaman</li>
+<li>Kapital</li>
+<li>Yamang tao</li>
+<li>Teknolohiya at inobasyon</li>
+</ul>
+
+<h4>Sukatan ng Kaunlaran</h4>
+<ul>
+<li>Human Development Index (HDI)</li>
+<li>Gross Domestic Product (GDP)</li>
+<li>Gross National Product (GNP)</li>
+</ul>
+
+<h4>Antas ng Kaunlaran</h4>
+<ul>
+<li><b>Developed</b> – Mataas ang GDP, HDI, at kita ng mamamayan.</li>
+<li><b>Developing</b> – May pag-unlad ngunit hindi pantay ang ekonomiya.</li>
+<li><b>Underdeveloped</b> – Mababa ang produksyon at industriyalisasyon.</li>
+</ul>
+
+</div>
+
+<div class="lesson-graphic">
+<img src="image2/hdi-map.png" alt="HDI World Map">
+</div>
+</div>
+</section>
+
+
+<section>
+<h2>Lesson 2</h2>
+<button class="collapsible">Show More</button>
+
+<div class="content card lesson-container">
+<div class="lesson-text">
+
+<h3>Agrikultura</h3>
+
+<p>
+Ang agrikultura ay agham at sining ng pagtatanim ng halaman at pag-aalaga ng hayop. 
+Ito ang isa sa pinakamahalagang sektor ng ekonomiya dahil nagbibigay ito ng pagkain, 
+trabaho, at hilaw na materyales para sa industriya.
+</p>
+
+<h4>Mga Gawaing Agrikultural</h4>
+<ul>
+<li>Pagsasaka</li>
+<li>Pangingisda</li>
+<li>Paghahayupan</li>
+<li>Paggugubat o pagtotroso</li>
+</ul>
+
+<h4>Kahalagahan ng Agrikultura</h4>
+<ul>
+<li>Pinagmumulan ng pagkain ng bansa.</li>
+<li>Nagbibigay ng trabaho sa maraming Pilipino.</li>
+<li>Nagbibigay ng hilaw na materyales sa industriya.</li>
+<li>Nagpapasok ng dolyar sa bansa sa pamamagitan ng export.</li>
+</ul>
+
+<h4>Mga Suliranin</h4>
+<ul>
+<li>Paliit na lupang sakahan</li>
+<li>Kakulangan sa pasilidad at imprastraktura</li>
+<li>Climate change</li>
+<li>Mapanirang pangingisda</li>
+<li>Pagkaubos ng kagubatan</li>
+</ul>
+
+</div>
+
+<div class="lesson-graphic">
+<img src="image2/agriculture-sectors.png" alt="Agriculture Sectors Diagram">
+</div>
+</div>
+</section>
+
+
+<section>
+<h2>Lesson 3</h2>
+<button class="collapsible">Show More</button>
+
+<div class="content card lesson-container">
+<div class="lesson-text">
+
+<h3>Sektor ng Industriya</h3>
+
+<p>
+Ang sektor ng industriya ay tumutukoy sa pagpoproseso ng mga hilaw na materyales upang 
+makalikha ng mga produkto para sa pamilihan. Mahalaga ito sa ekonomiya dahil 
+lumilikha ito ng trabaho at nagpapataas ng produksyon ng bansa.
+</p>
+
+<h4>Subsektor ng Industriya</h4>
+<ul>
+<li><b>Pagmimina</b> – Pagkuha ng yamang mineral.</li>
+<li><b>Pagmamanupaktura</b> – Pagproseso ng hilaw na materyales upang maging bagong produkto.</li>
+<li><b>Konstruksyon</b> – Pagtatayo ng gusali at imprastraktura.</li>
+<li><b>Utilities</b> – Serbisyong tubig, kuryente, at gas.</li>
+</ul>
+
+<h4>Kahalagahan</h4>
+<ul>
+<li>Nagbibigay ng maraming trabaho.</li>
+<li>Pinoproseso ang produkto mula sa agrikultura.</li>
+<li>Nagpapasok ng dolyar sa pamamagitan ng export.</li>
+</ul>
+
+<h4>Mga Suliranin</h4>
+<ul>
+<li>Kakulangan sa pondo</li>
+<li>Matinding kompetisyon</li>
+<li>Paghina ng lokal na industriya</li>
+</ul>
+
+</div>
+
+<div class="lesson-graphic">
+<img src="image2/industry-process.png" alt="Industrial Production Diagram">
+</div>
+</div>
+</section>
+
+
+<section>
+<h2>Lesson 4</h2>
+<button class="collapsible">Show More</button>
+
+<div class="content card lesson-container">
+<div class="lesson-text">
+
+<h3>Sektor ng Paglilingkod</h3>
+
+<p>
+Ang sektor ng paglilingkod ay nagbibigay ng iba't ibang serbisyo sa mga mamamayan 
+at negosyo. Hindi ito gumagawa ng produkto ngunit mahalaga ito sa pagtakbo ng 
+ekonomiya dahil sinusuportahan nito ang ibang sektor.
+</p>
+
+<h4>Mga Halimbawa</h4>
+<ul>
+<li>Edukasyon</li>
+<li>Transportasyon</li>
+<li>Turismo</li>
+<li>Kalusugan</li>
+<li>Komunikasyon</li>
+</ul>
+
+<h4>Kahalagahan</h4>
+<ul>
+<li>Nagbibigay ng maraming trabaho.</li>
+<li>Tumutulong sa pag-unlad ng turismo at negosyo.</li>
+<li>Sinusuportahan ang sektor ng agrikultura at industriya.</li>
+</ul>
+
+</div>
+
+<div class="lesson-graphic">
+<img src="image2/service-sector.png" alt="Service Sector Illustration">
+</div>
+</div>
+</section>
+
+
+<section>
+<h2>Lesson 5</h2>
+<button class="collapsible">Show More</button>
+
+<div class="content card lesson-container">
+<div class="lesson-text">
+
+<h3>Impormal na Sektor</h3>
+
+<p>
+Ang impormal na sektor ay binubuo ng mga gawaing pangkabuhayan na hindi pormal 
+na nakarehistro o hindi nakatala sa pamahalaan. Karaniwang ginagawa ito upang 
+magkaroon ng kabuhayan lalo na sa mga developing countries.
+</p>
+
+<h4>Mga Anyo</h4>
+<ul>
+<li>Hindi nakarehistrong negosyo (hal. sidewalk vendors)</li>
+<li>Hindi nakatalang negosyo</li>
+<li>Ilegal na gawain</li>
+</ul>
+
+<h4>Katangian</h4>
+<ul>
+<li>Maaaring gawin kahit sa loob ng bahay.</li>
+<li>Hindi nangangailangan ng malaking kapital.</li>
+<li>Kadalasang ginagawa upang makaligtas sa kahirapan.</li>
+</ul>
+
+<h4>Epekto sa Ekonomiya</h4>
+<ul>
+<li>Pagbaba ng nalilikom na buwis.</li>
+<li>Paglaganap ng ilegal na gawain.</li>
+<li>Posibleng panganib sa mga mamimili.</li>
+</ul>
+
+</div>
+
+<div class="lesson-graphic">
+<img src="image2/informal-sector.png" alt="Street Vendors Informal Sector">
+</div>
+</div>
+</section>
+
+
+<section>
+<h2>Lesson 6</h2>
+<button class="collapsible">Show More</button>
+
+<div class="content card lesson-container">
+<div class="lesson-text">
+
+<h3>Kalakalang Panlabas</h3>
+
+<p>
+Ang kalakalang panlabas ay tumutukoy sa palitan ng produkto at serbisyo sa pagitan 
+ng iba't ibang bansa. Ito ay mahalaga upang makuha ng isang bansa ang mga 
+produktong hindi nito kayang likhain at mapalawak ang pamilihan ng lokal na produkto.
+</p>
+
+<h4>Uri ng Kalakalan</h4>
+<ul>
+<li><b>Export</b> – Pagluluwas ng produkto sa ibang bansa.</li>
+<li><b>Import</b> – Pag-aangkat ng produkto mula sa ibang bansa.</li>
+</ul>
+
+<h4>Mga Dahilan ng Kalakalang Panlabas</h4>
+<ul>
+<li>Pagkakaiba ng teknolohiya</li>
+<li>Pagkakaiba ng likas na yaman</li>
+<li>Pagkakaiba ng gastos sa produksyon</li>
+<li>Pagkakaiba ng panlasa ng mamimili</li>
+</ul>
+
+<h4>Mga Patakaran</h4>
+<ul>
+<li>Tariff – buwis sa imported na produkto</li>
+<li>Quota – limitasyon sa dami ng inaangkat</li>
+<li>Subsidy – tulong ng pamahalaan sa lokal na industriya</li>
+</ul>
+
+<h4>Mga Konsepto</h4>
+<ul>
+<li><b>Absolute Advantage</b> – Mas maraming nalilikha gamit ang mas kaunting resources.</li>
+<li><b>Comparative Advantage</b> – Espesyalisasyon sa produktong mas mahusay gawin.</li>
+</ul>
+
+</div>
+
+<div class="lesson-graphic">
+<img src="image2/import-export-diagram.png" alt="Import Export Trade Diagram">
+</div>
+</div>
+</section>
+
+<footer>
+    Credits: <a href="google.com"> Google Photos </a>
+</footer>
+
+<script>
+// Collapsible lessons
+const collapsibles = document.querySelectorAll(".collapsible");
+collapsibles.forEach(btn => {
+    btn.addEventListener("click", function() {
+        const content = this.nextElementSibling;
+        if(content.style.display === "block") {
+            content.style.display = "none";
+            this.textContent = "Show More";
+        } else {
+            content.style.display = "block";
+            this.textContent = "Show Less";
+        }
+    });
+});
+
+// Navigation confirmation
+const navLinks = document.querySelectorAll('header a, nav a');
+navLinks.forEach(link => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const currentPage = window.location.pathname.split('/').pop();
+        const targetPage = this.getAttribute('href');
+
+        if(targetPage === currentPage || (targetPage === "" && currentPage === "index.html")) {
+            alert("You are already on this page!");
+        } else {
+            if(confirm(`You are about to go to ${this.textContent.trim()}. Continue?`)) {
+                window.location.href = targetPage;
+            }
+        }
+    });
+});
+</script>
+
+</body>
+</html>
