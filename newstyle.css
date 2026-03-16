@@ -1,0 +1,170 @@
+/* GENERAL RESET & FONT */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif;
+    background-color: #f5f5f0; /* soft cream */
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #f0e5d8; /* parchment */
+    padding: 1rem 2rem;
+    text-align: right;
+    font-style: italic;
+    border-bottom: 2px solid #d4af37; /* gold accent */
+}
+
+header a {
+    color: #bfa44f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #dde6f0; /* soft blue theme */
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    text-decoration: none;
+    color: #bfa44f;
+    font-weight: bold;
+    margin-left: 1rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* SECTION STYLING */
+section {
+    padding: 2rem;
+    margin: 1rem auto;
+    max-width: 1000px;
+}
+
+/* CARD STYLING */
+.card {
+    background-color: #fff8e7; /* parchment */
+    border: 2px solid #d4af37; /* gold */
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* SIDE-BY-SIDE LAYOUT */
+.lesson-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.lesson-text, .lesson-graphic {
+    flex: 1;
+    min-width: 250px;
+}
+
+.lesson-graphic {
+    background-color: #eef2f7;
+    border: 1px dashed #d4af37;
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 150px;
+    font-style: italic;
+}
+
+/* COLLAPSIBLE LESSONS */
+.collapsible {
+    cursor: pointer;
+    padding: 0.5rem;
+    background-color: #dfe9f5;
+    border: none;
+    outline: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-bottom: 0.5rem;
+}
+
+.active, .collapsible:hover {
+    background-color: #c3d7ef;
+}
+
+/* HIDDEN CONTENT */
+.content {
+    display: none;
+    padding: 1rem 0;
+}
+
+/* EVENT CARD STYLING */
+.event-card {
+    background-color: #e7e3d5;
+    border: 2px solid #bfa44f;
+    border-radius: 15px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    min-height: 180px;
+    transition: transform 0.2s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+/* FONT STYLING */
+h2, h3 {
+    color: #826f4c; /* gold/brown */
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+    .lesson-container {
+        flex-direction: column;
+    }
+}
+
+/* DIVIDER STYLING */
+.divider {
+    border-top: 3px solid #d4af37;
+    margin: 2rem 0;
+    width: 100px;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #f0e5d8;
+    text-align: center;
+    padding: 1rem 2rem;
+    margin-top: 2rem;
+    font-style: italic;
+    border-top: 2px solid #d4af37;
+}
